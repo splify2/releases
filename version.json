@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-27T17:55:22Z",
+ "updated": "2026-11-29T08:54:13Z",
  "products": {
   "steer": {
    "title": "Ядро steer",
@@ -9347,9 +9347,29 @@
   "andromeda": {
    "title": "Andromeda",
    "repo": "splify2/andromeda",
-   "stable": "26.11.2",
+   "stable": "26.11.3",
    "prerelease": null,
    "versions": [
+    {
+     "version": "26.11.3",
+     "name": "Andromeda 26.11.3",
+     "channel": "stable",
+     "date": "2026-11-29",
+     "tag": "andromeda-v26.11.3",
+     "source": "https://github.com/splify2/andromeda/releases/tag/v26.11.3",
+     "changelog": "changelogs/andromeda/26.11.3.md",
+     "assets": [
+      {
+       "name": "andromeda-26.11.3-all.s2p",
+       "size": 347370,
+       "sha256": "26b2304d072274a78e356bc5515b924424b5b6ecc70a5369f7f11e9f84b6e72b",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/andromeda-v26.11.3/andromeda-26.11.3-all.s2p",
+        "https://github.com/splify2/andromeda/releases/download/v26.11.3/andromeda-26.11.3-all.s2p"
+       ]
+      }
+     ]
+    },
     {
      "version": "26.11.2",
      "name": "Andromeda 26.11.2",
