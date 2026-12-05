@@ -1,13 +1,276 @@
 {
  "schema": 1,
- "updated": "2026-12-03T17:48:45Z",
+ "updated": "2026-12-05T17:40:27Z",
  "products": {
   "steer": {
    "title": "Ядро steer",
    "repo": "splify2/steer",
-   "stable": "2.3.0",
+   "stable": "2.4.0",
    "prerelease": null,
    "versions": [
+    {
+     "version": "2.4.0",
+     "name": "steer 2.4.0",
+     "channel": "stable",
+     "date": "2026-12-05",
+     "tag": "steer-v2.4.0",
+     "source": "https://github.com/splify2/steer/releases/tag/v2.4.0",
+     "changelog": "changelogs/steer/2.4.0.md",
+     "assets": [
+      {
+       "name": "steer-core-2.4.0-1_aarch64_cortex-a53.apk",
+       "size": 1834342,
+       "sha256": "c8791c164d2d83bfca2ca677dd2a4d7c51b398abec5173b5a38eac385aabcdb8",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a53.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a53.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_cortex-a53.ipk",
+       "size": 1834965,
+       "sha256": "1e4ba2aa7a595f5a17e3cbef595f28b25c1493c4da4b4591f86abdd4bf7ac964",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a53.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a53.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_cortex-a72.apk",
+       "size": 1756826,
+       "sha256": "19be0f917cfcbeb12d929d773d42758ca48b5270810ee7544837565f3a8dbd08",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a72.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a72.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_cortex-a72.ipk",
+       "size": 1759319,
+       "sha256": "b7e10c25064b595417d94e92ab3d3cceb790d20daab0380ecd4e9a0281e50b7d",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a72.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a72.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_cortex-a73.apk",
+       "size": 1756804,
+       "sha256": "00d73d0dbcd62fe791c99bb8cdc6ed7c5e5e3218c532e7665c63cc522e527f31",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a73.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a73.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_cortex-a73.ipk",
+       "size": 1759329,
+       "sha256": "3035ec56caae2b7c16c537995515ad833d211506dfffefd9e5181f7639d34457",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a73.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_cortex-a73.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_generic.apk",
+       "size": 1772462,
+       "sha256": "e862c0667a4afbb6d4f9f8909317d08ba40ae826dc6578c36abf8a30a4b982dd",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_generic.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_generic.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_aarch64_generic.ipk",
+       "size": 1774024,
+       "sha256": "dda9ab69fbb9b1d54cacbdd2e388320e3e12d7bce40871fc9572775d24a77ad4",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_aarch64_generic.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_aarch64_generic.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a7.apk",
+       "size": 1796408,
+       "sha256": "94ebd47e21fb7fad6dfbfac5ad8e07ace8f37793626dbbe0061d1314a9e22b64",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a7.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a7.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a7.ipk",
+       "size": 1799679,
+       "sha256": "bc99c0599fb3f914b6ad08eda439a5577b4aa809641663d34a6218cb9781236a",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a7.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a7.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a7_neon-vfpv4.apk",
+       "size": 1826670,
+       "sha256": "0c79e8ea79e2d414d404c3c45de96f533c4b328617c673ed468fee5a9892b78c",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a7_neon-vfpv4.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a7_neon-vfpv4.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a7_neon-vfpv4.ipk",
+       "size": 1830646,
+       "sha256": "765d5e3f478321bd1740f0c7657003d8ac252e44799d9d888e5272ecf54100e5",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a7_neon-vfpv4.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a7_neon-vfpv4.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a9.apk",
+       "size": 1796574,
+       "sha256": "77f44c4ee3998bf863b83d3972a2d52a8da25e34b9876773214e03f29a35f69b",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a9.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a9.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a9.ipk",
+       "size": 1800264,
+       "sha256": "8d180f23ba7eac0798ea1c02994a59c320659e0d7bbc0881a5cfeea593e44764",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a9.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a9.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a9_neon.apk",
+       "size": 1824160,
+       "sha256": "a268d7de4fc9433461d2d7b6155f5d7bcbbae7abc5603907609fdb54755044a2",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_neon.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_neon.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a9_neon.ipk",
+       "size": 1827995,
+       "sha256": "e3967d56f4ec68b556c4662f305f3c4c778e15d0120fc1ebd10335c777a5b3f0",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_neon.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_neon.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a9_vfpv3-d16.apk",
+       "size": 1824182,
+       "sha256": "aea6a9be17030fcc94e205ec642a657df0d9195e6c0069f9329e4f1f23f3e7da",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_vfpv3-d16.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_vfpv3-d16.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_arm_cortex-a9_vfpv3-d16.ipk",
+       "size": 1828148,
+       "sha256": "89c9817d8b62f631c947539a3cab17cb21b5345e9e963eb4e745869c397caee2",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_vfpv3-d16.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_arm_cortex-a9_vfpv3-d16.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_mips_24kc.apk",
+       "size": 2002853,
+       "sha256": "6f62ff35b6d7f1c85722a65168e0c96b3ea3e8d508d33a5efb8e0da201d67ce0",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_mips_24kc.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_mips_24kc.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_mips_24kc.ipk",
+       "size": 2011708,
+       "sha256": "a85c7a51b63b4a4faf14a1ba7da7d3f23531931154bfdc3fb5e028bb5e40a9f4",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_mips_24kc.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_mips_24kc.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_mipsel_24kc.apk",
+       "size": 1994421,
+       "sha256": "0e5e9f5fb771493a4c768cdadb2c7c4fe91be524e389957e1c7ff6a5f74b4ab4",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_mipsel_24kc.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_mipsel_24kc.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_mipsel_24kc.ipk",
+       "size": 2000270,
+       "sha256": "29d7aa2cd2b24c28d2746d0d636d07a12f5a94cf5b3dd6fa06b053cf8a946573",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_mipsel_24kc.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_mipsel_24kc.ipk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_x86_64.apk",
+       "size": 1778466,
+       "sha256": "8abd3041cc33779c0f648bec97da30ad623ea295660bafe807d4f18596785e9c",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_x86_64.apk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_x86_64.apk"
+       ]
+      },
+      {
+       "name": "steer-core-2.4.0-1_x86_64.ipk",
+       "size": 1781272,
+       "sha256": "f2b04b290c41277af4736c8b23b3edea1153cc7bbeaf37dd0ed14f60d4e308c4",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-core-2.4.0-1_x86_64.ipk",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-core-2.4.0-1_x86_64.ipk"
+       ]
+      },
+      {
+       "name": "steer-hub-aarch64.tar.gz",
+       "size": 1139252,
+       "sha256": "c8f27f66c2d78495c85026390b6ac1ddf0e6d73eb026b2e13793f087ff1d6995",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-hub-aarch64.tar.gz",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-hub-aarch64.tar.gz"
+       ]
+      },
+      {
+       "name": "steer-hub-x86_64.tar.gz",
+       "size": 1137640,
+       "sha256": "549a7e78c16ed6eb6adb4615ed6ff264ac2018fa8e299c5ae2a877fa65230943",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-hub-x86_64.tar.gz",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-hub-x86_64.tar.gz"
+       ]
+      },
+      {
+       "name": "steer-obfs-2.4.0-aarch64.tar.gz",
+       "size": 57610,
+       "sha256": "ba4388f07648d70943949ca81e0fe3cf8593537653e4c2f12acd3fdbfb6a134f",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-obfs-2.4.0-aarch64.tar.gz",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-obfs-2.4.0-aarch64.tar.gz"
+       ]
+      },
+      {
+       "name": "steer-obfs-2.4.0-x86_64.tar.gz",
+       "size": 50899,
+       "sha256": "6229abb136a69ca44f72247b84c6719e24c909393335504250b4d16eaf88da4d",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steer-v2.4.0/steer-obfs-2.4.0-x86_64.tar.gz",
+        "https://github.com/splify2/steer/releases/download/v2.4.0/steer-obfs-2.4.0-x86_64.tar.gz"
+       ]
+      }
+     ]
+    },
     {
      "version": "2.3.0",
      "name": "steer 2.3.0",
@@ -2335,251 +2598,6 @@
        "urls": [
         "https://github.com/splify2/releases/releases/download/steer-v2.1.3/steer-obfs-2.1.3-x86_64.tar.gz",
         "https://github.com/splify2/steer/releases/download/v2.1.3/steer-obfs-2.1.3-x86_64.tar.gz"
-       ]
-      }
-     ]
-    },
-    {
-     "version": "2.1.2",
-     "name": "steer 2.1.2",
-     "channel": "stable",
-     "date": "2026-11-11",
-     "tag": "steer-v2.1.2",
-     "source": "https://github.com/splify2/steer/releases/tag/v2.1.2",
-     "changelog": "changelogs/steer/2.1.2.md",
-     "assets": [
-      {
-       "name": "steer-core-2.1.2-1_aarch64_cortex-a53.apk",
-       "size": 2425424,
-       "sha256": "c5cd06e7949acde8c52a83cc63a0b00ab96c5005c2ab98ea7a919f5d376fe23f",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a53.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a53.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_cortex-a53.ipk",
-       "size": 2426858,
-       "sha256": "36a7235e18af711a77c917a3471f96300c0929a47d89cf1d0c278ce6089267ad",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a53.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a53.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_cortex-a72.apk",
-       "size": 2295635,
-       "sha256": "69c5fbe37c7569947528f67b44ebc95037021039c7364b2f9bb04cc78bba0d4b",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a72.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a72.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_cortex-a72.ipk",
-       "size": 2298614,
-       "sha256": "7365bbdedcc71bc7a476efb146eb1fd8b8ac184d4895ce87d945b9d9aae0c8bc",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a72.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a72.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_cortex-a73.apk",
-       "size": 2295639,
-       "sha256": "47569fc29447e1f7ec08402691815f00404b7e99cea3ad60ee4ace4ee76f1c74",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a73.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a73.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_cortex-a73.ipk",
-       "size": 2298578,
-       "sha256": "970baca9906a1190e07041f89c4fd0073ee65478a2d279e72bac04d1c9231e65",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a73.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_cortex-a73.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_generic.apk",
-       "size": 2292536,
-       "sha256": "644f683a2aba5b7003ba5241cd38f67f6a7ca42cb658cb4a7a790d899a948482",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_generic.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_generic.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_aarch64_generic.ipk",
-       "size": 2295455,
-       "sha256": "91b0b96081d5705ce731dc60b93353638e1da16ab6a56fb8c5acbe0e5197ed92",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_aarch64_generic.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_aarch64_generic.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a7_neon-vfpv4.apk",
-       "size": 2369611,
-       "sha256": "3cd8b62775722bf35b102e24ee5647235129c64a871649bbf03e1c8650b321c2",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a7_neon-vfpv4.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a7_neon-vfpv4.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a7_neon-vfpv4.ipk",
-       "size": 2373536,
-       "sha256": "299d4c6e4f49eca0a841a7a11ac0d453562c9fa89ca593e241aede99d82d6c19",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a7_neon-vfpv4.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a7_neon-vfpv4.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a9.apk",
-       "size": 2367677,
-       "sha256": "92d5427743a6c90537cd9e48ebece62bc1f28a1c35cc1fc41887ea40374af737",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a9.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a9.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a9.ipk",
-       "size": 2371604,
-       "sha256": "ff9d48fff95e20a5f0ca14f7a1c4fabfa042b2e8a8d040b99f0d142576407ef6",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a9.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a9.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a9_neon.apk",
-       "size": 2367616,
-       "sha256": "17c69fb33818854fbad44c619f025b2a73dca0e7c52996f187fd07a12bb4863b",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_neon.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_neon.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a9_neon.ipk",
-       "size": 2371469,
-       "sha256": "a1de6a8b19147e40ba4983fb0b36109e0a095099232b0cd20db7a4cb60f1552e",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_neon.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_neon.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a9_vfpv3-d16.apk",
-       "size": 2367579,
-       "sha256": "bd325b45059e63fa0a77657d3adff2f461a8c970e47c4d79df6d278d264fb297",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_vfpv3-d16.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_vfpv3-d16.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_arm_cortex-a9_vfpv3-d16.ipk",
-       "size": 2371454,
-       "sha256": "2f5544dc971070a79f135a66b71686e322f17de86b13c75ea8cbe6458d2141b8",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_vfpv3-d16.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_arm_cortex-a9_vfpv3-d16.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_mips_24kc.apk",
-       "size": 2627173,
-       "sha256": "ca9575a0618035173f38f4c47b8707e9d5d5f7e876dd5fe2b9f213aaf4c1739e",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_mips_24kc.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_mips_24kc.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_mips_24kc.ipk",
-       "size": 2636839,
-       "sha256": "ab82f96008c9e0398c99ddac382ef406a76959394aac08e9de2380b8d4a8ee93",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_mips_24kc.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_mips_24kc.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_mipsel_24kc.apk",
-       "size": 2615431,
-       "sha256": "a6d4544703b7dacd53a0a5504a5f2aa8ab74c9aa6fdc71a3cd882cff359866e3",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_mipsel_24kc.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_mipsel_24kc.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_mipsel_24kc.ipk",
-       "size": 2621426,
-       "sha256": "82483c1b60ae02aa2269eac0d6a745d65f7249238229cd3bfd4aa69200926082",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_mipsel_24kc.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_mipsel_24kc.ipk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_x86_64.apk",
-       "size": 2349605,
-       "sha256": "de365ec37e260a1aa166974a2d035b747fcfaa782751fcfd36bb025bfc7c324f",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_x86_64.apk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_x86_64.apk"
-       ]
-      },
-      {
-       "name": "steer-core-2.1.2-1_x86_64.ipk",
-       "size": 2355704,
-       "sha256": "792a6427c4d4e6e97c2860768370c3777d6f854671def62790757cf73e3f6c57",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-core-2.1.2-1_x86_64.ipk",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-core-2.1.2-1_x86_64.ipk"
-       ]
-      },
-      {
-       "name": "steer-hub-aarch64.tar.gz",
-       "size": 1076676,
-       "sha256": "7001e1c0497134f4a202d1daf8a983f5fa01e27f81820e35f18524c0437dada5",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-hub-aarch64.tar.gz",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-hub-aarch64.tar.gz"
-       ]
-      },
-      {
-       "name": "steer-hub-x86_64.tar.gz",
-       "size": 1075835,
-       "sha256": "46735800d1b0df228ecf8263def557a2f1af94855b25aeca7eb8cbbdfc8fe280",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-hub-x86_64.tar.gz",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-hub-x86_64.tar.gz"
-       ]
-      },
-      {
-       "name": "steer-obfs-2.1.2-aarch64.tar.gz",
-       "size": 56591,
-       "sha256": "74a295899a6b8eee85fe0b70c0c424f8e665bcd5e2c89a45333301cc585e527f",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-obfs-2.1.2-aarch64.tar.gz",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-obfs-2.1.2-aarch64.tar.gz"
-       ]
-      },
-      {
-       "name": "steer-obfs-2.1.2-x86_64.tar.gz",
-       "size": 49857,
-       "sha256": "3a7db94c38a85d0e6024f8cce5baadf6a8a3449e9cf60aacb403f92fdff562f2",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/steer-v2.1.2/steer-obfs-2.1.2-x86_64.tar.gz",
-        "https://github.com/splify2/steer/releases/download/v2.1.2/steer-obfs-2.1.2-x86_64.tar.gz"
        ]
       }
      ]
