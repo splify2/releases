@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17T20:16:28Z",
+ "updated": "2026-12-19T12:01:31Z",
  "products": {
   "steer": {
    "title": "Ядро steer",
@@ -2643,9 +2643,65 @@
   "splify2": {
    "title": "splify2",
    "repo": "splify2/splify2",
-   "stable": "26.11.7",
+   "stable": "26.12.0",
    "prerelease": null,
    "versions": [
+    {
+     "version": "26.12.0",
+     "name": "splify2 26.12.0",
+     "channel": "stable",
+     "date": "2026-12-19",
+     "tag": "splify2-v26.12.0",
+     "source": "https://github.com/splify2/splify2/releases/tag/v26.12.0",
+     "changelog": "changelogs/splify2/26.12.0.md",
+     "assets": [
+      {
+       "name": "install.sh",
+       "size": 65368,
+       "sha256": "9f697d6781127ca803cdecb981015bfb1f6115b5337b3ef1d72645c3058ffae8",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/splify2-v26.12.0/install.sh",
+        "https://github.com/splify2/splify2/releases/download/v26.12.0/install.sh"
+       ]
+      },
+      {
+       "name": "luci-app-splify2-26.12.0-1_all.ipk",
+       "size": 885106,
+       "sha256": "079fbba829c3026d3e6e5898cda3b7e37e7d9789ff1347c587c4e13d69c24fd6",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/splify2-v26.12.0/luci-app-splify2-26.12.0-1_all.ipk",
+        "https://github.com/splify2/splify2/releases/download/v26.12.0/luci-app-splify2-26.12.0-1_all.ipk"
+       ]
+      },
+      {
+       "name": "luci-app-splify2-26.12.0-1_noarch.apk",
+       "size": 881936,
+       "sha256": "f566b86c11ca10288d1dd21864e006fcdd532b9b287eafcc83dffc909ddbb9c9",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/splify2-v26.12.0/luci-app-splify2-26.12.0-1_noarch.apk",
+        "https://github.com/splify2/splify2/releases/download/v26.12.0/luci-app-splify2-26.12.0-1_noarch.apk"
+       ]
+      },
+      {
+       "name": "splify2-26.12.0-1_all.ipk",
+       "size": 885106,
+       "sha256": "079fbba829c3026d3e6e5898cda3b7e37e7d9789ff1347c587c4e13d69c24fd6",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/splify2-v26.12.0/splify2-26.12.0-1_all.ipk",
+        "https://github.com/splify2/splify2/releases/download/v26.12.0/splify2-26.12.0-1_all.ipk"
+       ]
+      },
+      {
+       "name": "splify2-26.12.0-1_noarch.apk",
+       "size": 881936,
+       "sha256": "f566b86c11ca10288d1dd21864e006fcdd532b9b287eafcc83dffc909ddbb9c9",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/splify2-v26.12.0/splify2-26.12.0-1_noarch.apk",
+        "https://github.com/splify2/splify2/releases/download/v26.12.0/splify2-26.12.0-1_noarch.apk"
+       ]
+      }
+     ]
+    },
     {
      "version": "26.11.7",
      "name": "splify2 26.11.7",
@@ -3110,44 +3166,6 @@
        "urls": [
         "https://github.com/splify2/releases/releases/download/splify2-v26.10.3/luci-app-splify2-26.10.3-1_noarch.apk",
         "https://github.com/splify2/splify2/releases/download/v26.10.3/luci-app-splify2-26.10.3-1_noarch.apk"
-       ]
-      }
-     ]
-    },
-    {
-     "version": "26.10.2",
-     "name": "26.10.2 Bode",
-     "channel": "stable",
-     "date": "2026-10-05",
-     "tag": "splify2-v26.10.2",
-     "source": "https://github.com/splify2/splify2/releases/tag/v26.10.2",
-     "changelog": "changelogs/splify2/26.10.2.md",
-     "assets": [
-      {
-       "name": "install.sh",
-       "size": 48480,
-       "sha256": "8f65f9fd88ae5181a7f5cb6dcaffc888445dcc52882f58c461c061ab6236a56b",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/splify2-v26.10.2/install.sh",
-        "https://github.com/splify2/splify2/releases/download/v26.10.2/install.sh"
-       ]
-      },
-      {
-       "name": "luci-app-splify2-26.10.2-1_all.ipk",
-       "size": 514505,
-       "sha256": "db8ad1285961903d541b9915111c20af758765921511d7ddfebe1cba68cce1e0",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/splify2-v26.10.2/luci-app-splify2-26.10.2-1_all.ipk",
-        "https://github.com/splify2/splify2/releases/download/v26.10.2/luci-app-splify2-26.10.2-1_all.ipk"
-       ]
-      },
-      {
-       "name": "luci-app-splify2-26.10.2-1_noarch.apk",
-       "size": 510556,
-       "sha256": "bfa90db0c8d5e3176fb72a877a4e9e5d9000cf507393b324108fc5c372025a05",
-       "urls": [
-        "https://github.com/splify2/releases/releases/download/splify2-v26.10.2/luci-app-splify2-26.10.2-1_noarch.apk",
-        "https://github.com/splify2/splify2/releases/download/v26.10.2/luci-app-splify2-26.10.2-1_noarch.apk"
        ]
       }
      ]
