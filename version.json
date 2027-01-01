@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T23:48:00Z",
+ "updated": "2027-01-01T23:50:57Z",
  "products": {
   "steer": {
    "title": "Ядро steer",
@@ -4749,9 +4749,38 @@
   "steerui": {
    "title": "SteerUI",
    "repo": "splify2/luci-app-steer",
-   "stable": "0.3.1",
+   "stable": "0.3.2",
    "prerelease": null,
    "versions": [
+    {
+     "version": "0.3.2",
+     "name": "SteerUI 0.3.2",
+     "channel": "stable",
+     "date": "2027-01-02",
+     "tag": "steerui-v0.3.2",
+     "source": "https://github.com/splify2/luci-app-steer/releases/tag/v0.3.2",
+     "changelog": "changelogs/steerui/0.3.2.md",
+     "assets": [
+      {
+       "name": "luci-app-steer-0.3.2-r1.apk",
+       "size": 676912,
+       "sha256": "1260abf7ac2d754407ef96c01ab90f4695a340820840fe6917282ccd36e27230",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steerui-v0.3.2/luci-app-steer-0.3.2-r1.apk",
+        "https://github.com/splify2/luci-app-steer/releases/download/v0.3.2/luci-app-steer-0.3.2-r1.apk"
+       ]
+      },
+      {
+       "name": "luci-app-steer_0.3.2-r1_all.ipk",
+       "size": 687850,
+       "sha256": "cb49360750dea2d786c97f0eadda14a62a36c9cde3898d0b253d51a7d34a2d32",
+       "urls": [
+        "https://github.com/splify2/releases/releases/download/steerui-v0.3.2/luci-app-steer_0.3.2-r1_all.ipk",
+        "https://github.com/splify2/luci-app-steer/releases/download/v0.3.2/luci-app-steer_0.3.2-r1_all.ipk"
+       ]
+      }
+     ]
+    },
     {
      "version": "0.3.1",
      "name": "SteerUI 0.3.1",
