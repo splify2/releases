@@ -30,6 +30,7 @@ import sys
 REPO = "splify2/releases"
 PRODUCTS = {
     "steer": ("Ядро steer", "splify2/steer"),
+    "steerui": ("SteerUI", "splify2/luci-app-steer"),
     "splify2": ("splify2", "splify2/splify2"),
     "steer-box-connector": ("steer-box-connector", "splify2/steer-box-connector"),
     "xsteer": ("xsteer", "splify2/xsteer"),

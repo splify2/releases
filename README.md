@@ -8,20 +8,20 @@
 
 Для загрузки зависимостей нужен доступ к репозиториям OpenWrt. Если используете `steer-box-connector`, [проверьте совместимость](#другие-пакеты) до обновления ядра.
 
-1. Подключитесь по SSH. Выполните `grep '^DISTRIB_ARCH=' /etc/openwrt_release`. В [релизе Steer 2.7.2](https://github.com/splify2/releases/releases/tag/steer-v2.7.2) выберите `steer-core` с этой архитектурой.
-2. Для интерфейса в LuCI скачайте `luci-app-steer` из [ветки steerui-dist](https://github.com/splify2/releases/tree/steerui-dist). Сверьте версию с `VERSION`, контрольную сумму с `SHA256SUMS`.
-3. Скопируйте пакеты в `/tmp` на роутере. Выберите команды для своего менеджера пакетов. Примеры для `x86_64` и SteerUI `0.1.0-r43`.
+1. Подключитесь по SSH. Выполните `grep '^DISTRIB_ARCH=' /etc/openwrt_release`. В [релизе Steer 2.8.4](https://github.com/splify2/releases/releases/tag/steer-v2.8.4) выберите `steer-core` с этой архитектурой.
+2. Для интерфейса в LuCI скачайте `luci-app-steer` из [релиза SteerUI 0.3.0](https://github.com/splify2/releases/releases/tag/steerui-v0.3.0).
+3. Скопируйте пакеты в `/tmp` на роутере. Выберите команды для своего менеджера пакетов. Примеры для `x86_64` и SteerUI `0.3.0-r1`.
 
 ```sh
 # OpenWrt 25.12
 apk update
-apk add --allow-untrusted /tmp/steer-core-2.7.2-1_x86_64.apk /tmp/luci-app-steer-0.1.0-r43.apk
+apk add --allow-untrusted /tmp/steer-core-2.8.4-1_x86_64.apk /tmp/luci-app-steer-0.3.0-r1.apk
 ```
 
 ```sh
 # OpenWrt 24.10 или 23.05
 opkg update
-opkg install /tmp/steer-core-2.7.2-1_x86_64.ipk /tmp/luci-app-steer_0.1.0-r43_all.ipk
+opkg install /tmp/steer-core-2.8.4-1_x86_64.ipk /tmp/luci-app-steer_0.3.0-r1_all.ipk
 ```
 
 Проверьте `steer version`. В LuCI откройте **Сервисы → SteerUI**. [Настройка ядра без LuCI](https://github.com/splify2/steer/blob/main/docs/guide.md).
@@ -65,11 +65,11 @@ opkg install /tmp/steer-core-2.7.2-1_x86_64.ipk /tmp/luci-app-steer_0.1.0-r43_al
 
 В [version.json](version.json) найдите значение `products.steer.stable` и запись с таким `version` в `products.steer.versions[]`. Поле `changelog` ведёт к описанию изменений, `source` к исходному релизу. В `assets[]` у каждого файла есть `name`, размер `size` в байтах, `sha256` и адреса `urls`. Первый адрес ведёт на GitHub Releases этого репозитория.
 
-Для проверки ядра сравните результат команды со значением `sha256` для этого имени файла. Для SteerUI используйте `SHA256SUMS` из той же ветки, что и пакет.
+Для проверки ядра сравните результат команды со значением `sha256` для этого имени файла. SteerUI лежит в том же каталоге, продукт `steerui`. Ветка `steerui-dist` осталась для обновления панели с версий до 0.3.0, новые версии туда не кладутся.
 
 ```sh
-sha256sum steer-core-2.7.2-1_x86_64.apk
-sha256sum luci-app-steer-0.1.0-r43.apk
+sha256sum steer-core-2.8.4-1_x86_64.apk
+sha256sum luci-app-steer-0.3.0-r1.apk
 ```
 
 - [Каталог на GitHub](https://raw.githubusercontent.com/splify2/releases/main/version.json) · [копия на сайте](https://splify2.github.io/releases/version.json) · [зеркало](https://cdn.jsdelivr.net/gh/splify2/releases@main/version.json)
@@ -87,4 +87,4 @@ sha256sum luci-app-steer-0.1.0-r43.apk
 
 ## Лицензия
 
-В корне репозитория нет общей лицензии. Для [Steer](https://github.com/splify2/steer/blob/main/LICENSE) действует GPL-3.0. В метаданных `luci-app-steer_0.1.0-r43_all.ipk` указана `GPL-2.0-only`.
+В корне репозитория нет общей лицензии. Для [Steer](https://github.com/splify2/steer/blob/main/LICENSE) действует GPL-3.0. Для [SteerUI](https://github.com/splify2/luci-app-steer/blob/main/LICENSE) тоже GPL-3.0.
