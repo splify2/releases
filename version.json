@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T23:09:08Z",
+ "updated": "2027-01-01T23:24:50Z",
  "products": {
   "steer": {
    "title": "Ядро steer",
@@ -4740,25 +4740,25 @@
      "channel": "stable",
      "date": "2027-01-02",
      "tag": "steerui-v0.3.1",
-     "source": "https://github.com/splify2/luci-app-steer/releases/tag/v0.3.1",
+     "source": "https://github.com/splify2/luci-app-steer/releases/tag/v0.3.1-r2",
      "changelog": "changelogs/steerui/0.3.1.md",
      "assets": [
       {
-       "name": "luci-app-steer-0.3.1-r1.apk",
-       "size": 664200,
-       "sha256": "b028b9ba59315b8356bd7230711d891711d2612230659e1d581b35b71640228b",
+       "name": "luci-app-steer-0.3.1-r2.apk",
+       "size": 675167,
+       "sha256": "0724c258619717e8ab918dfb97b93853eead21cd4434cfc95d3d42439889a583",
        "urls": [
-        "https://github.com/splify2/releases/releases/download/steerui-v0.3.1/luci-app-steer-0.3.1-r1.apk",
-        "https://github.com/splify2/luci-app-steer/releases/download/v0.3.1/luci-app-steer-0.3.1-r1.apk"
+        "https://github.com/splify2/releases/releases/download/steerui-v0.3.1/luci-app-steer-0.3.1-r2.apk",
+        "https://github.com/splify2/luci-app-steer/releases/download/v0.3.1-r2/luci-app-steer-0.3.1-r2.apk"
        ]
       },
       {
-       "name": "luci-app-steer_0.3.1-r1_all.ipk",
-       "size": 673297,
-       "sha256": "c3a87f1fd85b34e3e2023ad5bb6cc985374bdd480fe212da54210944d0de3c49",
+       "name": "luci-app-steer_0.3.1-r2_all.ipk",
+       "size": 686177,
+       "sha256": "4fe17862096257a607552961ac3597fb67acc25d6321cd31f33ca24106337209",
        "urls": [
-        "https://github.com/splify2/releases/releases/download/steerui-v0.3.1/luci-app-steer_0.3.1-r1_all.ipk",
-        "https://github.com/splify2/luci-app-steer/releases/download/v0.3.1/luci-app-steer_0.3.1-r1_all.ipk"
+        "https://github.com/splify2/releases/releases/download/steerui-v0.3.1/luci-app-steer_0.3.1-r2_all.ipk",
+        "https://github.com/splify2/luci-app-steer/releases/download/v0.3.1-r2/luci-app-steer_0.3.1-r2_all.ipk"
        ]
       }
      ]
